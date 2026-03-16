@@ -1,0 +1,91 @@
+.wrapper {
+  @apply w-full;
+}
+
+.gridLayout {
+  @apply grid grid-cols-1 lg:grid-cols-3 gap-6;
+}
+
+.uploadColumn {
+  @apply lg:col-span-2;
+}
+
+.sectionTitle {
+  @apply text-lg font-semibold mb-4;
+}
+
+.hiddenInput {
+  @apply hidden;
+}
+
+.uploadContent {
+  @apply space-y-2;
+}
+
+.uploadIcon {
+  @apply mx-auto h-12 w-12 text-gray-400;
+}
+
+.uploadText {
+  @apply text-sm text-gray-600;
+}
+
+.uploadHighlight {
+  @apply font-medium text-primary-600;
+}
+
+.uploadHint {
+  @apply text-xs text-gray-400;
+}
+
+.progressSection {
+  @apply mt-4 space-y-2;
+}
+
+.progressHeader {
+  @apply flex justify-between text-sm;
+}
+
+.progressLabel {
+  @apply text-gray-600;
+}
+
+.progressPercent {
+  @apply text-gray-500;
+}
+
+.progressMessage {
+  @apply text-xs text-gray-500;
+}
+
+.errorBox {
+  @apply mt-4 p-3 rounded-lg bg-red-50 text-red-700 text-sm;
+}
+
+.emptyState {
+  @apply text-sm text-gray-500;
+}
+
+.datasetList {
+  @apply space-y-2;
+}
+
+.datasetButton {
+  @apply w-full text-left p-3 rounded-lg border transition-colors;
+}
+
+.datasetButtonActive {
+  @apply border-primary-500 bg-primary-50;
+}
+
+.datasetButtonInactive {
+  @apply border-gray-200 hover:border-gray-300;
+}
+
+.datasetName {
+  @apply font-medium text-sm truncate;
+}
+
+.datasetMeta {
+  @apply text-xs text-gray-500 mt-1;
+}

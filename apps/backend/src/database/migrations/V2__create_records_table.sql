@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS records (
+    id SERIAL PRIMARY KEY,
+    dataset_id INTEGER NOT NULL REFERENCES datasets(id) ON DELETE CASCADE,
+    row_index INTEGER NOT NULL,
+    data JSONB NOT NULL,
+    identifier VARCHAR(512) NOT NULL,
+    created_at TIMESTAMP DEFAULT NOW() NOT NULL,
+    updated_at TIMESTAMP DEFAULT NOW() NOT NULL
+);
